@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a Mechanical Engineering student at Cornell University, graduating in December 2028. On Cornell Autonomous Underwater Vehicle (CUAUV), I design watertight battery pods and wind-up torpedos. At the Cornell Organic Robotics Laboratory, I develop a space gripper with integrated fiber optic sensing. I am seeking Mechanical Engineering roles in aerospace, consumer hardware, and robotics.
